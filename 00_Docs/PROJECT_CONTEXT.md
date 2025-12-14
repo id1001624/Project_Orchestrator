@@ -24,13 +24,14 @@
 **目標**: CyberLink 等級的 QA 邏輯  
 **心法**: "Think like a Tester"
 
-| 技能 | 內容 |
-|------|------|
-| 邏輯 | STLC、Bug Report (Jira 格式) |
-| 工具 | Chrome DevTools (Network, Elements) |
-| 語言 | Python 基礎 (變數、迴圈、函式) |
+| 技能 | 內容 | 進度 |
+|------|------|------|
+| 邏輯 | STLC、Bug Report (Jira 格式) | 📝 進行中 |
+| 工具 | Chrome DevTools (Network, Elements) | ⏳ 待開始 |
+| 語言 | Python 基礎 (變數、迴圈、函式) | ✅ **完成 (mission 1-7)** |
 
 **產出**:
+- [x] Python 基礎完成 (7/7 missions)
 - [ ] Bug Report (真實網站抓 Bug)
 - [ ] Python「自動抽籤機」
 
@@ -70,14 +71,15 @@
 ## 📍 當前進度
 
 - **Phase**: 1 - 生存與偵查
-- **Focus**: Python 基礎
+- **Focus**: Python 基礎 ✅ **完成**
+- **Next**: Chrome DevTools、Bug Report、自動抽籤機
 - **Last Updated**: 2025-12-14
 
 ---
 
 ## 🔗 快速導航
 
-- [[20251214_Log|今日日誌]]
-- 程式碼練習 → `01_Phase1_Survival/`
-- 成果展示 → `Portfolio/`
-- 整體專案README.md → `README.md`
+- [今日日誌](./20251214_Log.md)
+- [Python 基礎練習](../01_Phase1_Survival/Python_Basics/) — ✅ 完成
+- [成果展示](../Portfolio/)
+- [GitHub Repo](https://github.com/id1001624/Project_Orchestrator)
