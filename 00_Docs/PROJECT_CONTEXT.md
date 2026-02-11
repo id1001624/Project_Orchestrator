@@ -1,13 +1,13 @@
-# PROJECT_CONTEXT.md — Cipher's External Memory
+# PROJECT_CONTEXT.md — Nyver's External Memory
 
 > [!warning] AI 必讀
 > 每次新對話，請先讀取此檔案以恢復上下文。
 
 ---
 
-## 🎭 Cipher's Protocol
+## 🎭 Nyver's Protocol
 
-- **User Name**: Cipher
+- **User Name**: Nyver
 - **Current Status**: Python Beginner (Lv.1)
 - **Goal**: 成為 **Agentic Workflow Architect** (路徑: QA → SDET)
 - **Philosophy**: "Smart Lazy" — 效率優先，自動化取代手動

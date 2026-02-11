@@ -1,6 +1,6 @@
-# Project Cipher - QA to SDET Learning Roadmap
+# Project Nyver - QA to SDET Learning Roadmap
 
-**學習者**: Cipher
+**學習者**: Nyver
 **目標職位**: 初階 QA 自動化測試工程師
 **目標薪資**: 月薪 4-5 萬（台灣）
 **時間規劃**: 6 個月（2026年2月 - 2026年8月）
@@ -51,7 +51,7 @@ AcademyBugs 是一個故意埋了 25 個真實 bug 的電商練習網站。這�
 
 **交付成果**:
 
-- GitHub Repo: `cipher-academybugs-testing`
+- GitHub Repo: `nyver-academybugs-testing`
 - 20-25 份 Bug Report（使用 JIRA 格式）
 - README 說明測試策略與發現的 bug 類型
 - Bug Report 範本（可重複使用）
@@ -111,7 +111,7 @@ The Internet (herokuapp) 是全球 QA 最常用的測試練習網站，包含各
 
 **交付成果**:
 
-- GitHub Repo: `cipher-automation-framework`
+- GitHub Repo: `nyver-automation-framework`
 - 10 個自動化測試腳本（Python + Playwright）
 - pytest 測試架構（conftest.py, fixtures）
 - Allure 測試報告（HTML 格式）
@@ -233,7 +233,7 @@ Perplexity AI 是一個 AI 搜尋引擎，結合了搜尋與生成式 AI。這�
 
 **交付成果**:
 
-- GitHub Repo: `cipher-api-testing`
+- GitHub Repo: `nyver-api-testing`
 - API 測試套件（Python + Requests + pytest）
 - JSON schema 驗證
 - 測試報告（Allure）
@@ -249,10 +249,10 @@ def test_get_all_users():
    assert isinstance(response.json(), list)
 
 def test_create_user():
-   payload = {"name": "Cipher", "job": "QA"}
+   payload = {"name": "Nyver", "job": "QA"}
    response = requests.post(f"{BASE_URL}/users", json=payload)
    assert response.status_code == 201
-   assert response.json()["name"] == "Cipher"
+   assert response.json()["name"] == "Nyver"
 ```
 
 **學習重點**:

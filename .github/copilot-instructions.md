@@ -4,7 +4,7 @@
 > 每次新對話先讀 `00_Docs/PROJECT_CONTEXT.md`（AI 外掛記憶體）。
 
 ## 🎯 專案定位
-- Cipher 的 QA → SDET 學習倉庫，核心哲學是 "Smart Lazy"（效率優先、自動化取代手動）。
+- Nyver 的 QA → SDET 學習倉庫，核心哲學是 "Smart Lazy"（效率優先、自動化取代手動）。
 - 主要素材集中在 `00_Docs/`，實作任務在 `01_Phase1_Survival/`。
 
 ## 🧭 必要閱讀規則
@@ -25,6 +25,11 @@
 - 新增日誌後，更新 `00_Docs/PROJECT_CONTEXT.md` 的「今日日誌」連結。
 - 日誌需使用 Obsidian 語法（參考 `.github/prompts/NotesRules.instructions.md`）。
 
+## 📄 README.md 更新規則
+- README.md 是面試用作品集，每完成一個階段性成果需同步更新「學習進度」表格。
+- 新增專案或技術時，更新「使用的工具與技術」段落。
+- 保持語氣真誠但專業，避免過度謙虛的描述。
+
 ## ✍️ 語言與筆記格式
 - 一律使用繁體中文，技術術語保持英文。
 - 產出筆記需遵循 `.github/prompts/NotesRules.instructions.md`（Obsidian 格式、callout）。
@@ -39,3 +44,23 @@
 ## 🚫 避免事項
 - 不給空泛建議（例如「寫測試」「處理錯誤」），必須對應本專案具體任務。
 - 不使用簡體中文。
+
+---
+
+## 📂 資料夾結構
+
+```
+Project_Orchestrator/
+├── 00_Docs/                      # 學習文檔與進度追蹤
+│   ├── PROJECT_CONTEXT.md        # ⭐ AI 外掛記憶體（協議 + 地圖）
+│   └── YYYYMMDD_Log.md          # 日誌追蹤
+├── 01_Phase1_Survival/           # Phase 1：生存與偵查 (Month 1-3)
+│   ├── Python_Basics/           # ✅ mission_01.py ~ mission_07.py
+│   ├── Chrome_DevTools/         # DevTools 筆記區
+│   └── Bug_Reports/             # Bug Report 練習區
+├── 02_Phase2_Automation/         # Phase 2：自動化武裝 (Month 4-6)
+├── 03_Phase3_Agent/             # Phase 3：指揮官覺醒 (Month 7-9)
+└── Portfolio/                   # 成果展示（面試用）
+```
+
+---
