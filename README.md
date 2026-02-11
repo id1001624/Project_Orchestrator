@@ -36,6 +36,19 @@ Project_Orchestrator/
 
 ---
 
+## 🧱 Tech Stack & Architecture
+
+- **角色定位**: 本倉庫是學習戰役的主控台與文檔中心，實作任務依 Phase 放在對應資料夾。
+- **技術棧**: Python, Playwright, Requests, pytest, Git, GitHub Actions (Phase 2 之後)。
+- **產出流向**:
+	- 筆記與規則 → `00_Docs/`
+	- 任務實作 → `01_Phase1_Survival/` 起，依 Phase 擴充
+	- 成果展示 → `Portfolio/`
+- **路線圖**: 詳見 `00_Docs/PROJECT_OVERVIEW.md`
+- **AI 記憶與 TODO**: 詳見 `00_Docs/PROJECT_CONTEXT.md`
+
+---
+
 ## 🟢 Phase 1：生存與偵查 (Month 1-3)
 
 **目標**: CyberLink 等級的 QA 邏輯  

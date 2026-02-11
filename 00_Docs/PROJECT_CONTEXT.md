@@ -18,68 +18,45 @@
 
 ---
 
-## 🗺️ 9 個月戰役地圖
+## 🗺️ 6 個月學習路線
 
-### 🟢 Phase 1：生存與偵查 (Month 1-3)
-**目標**: CyberLink 等級的 QA 邏輯  
-**心法**: "Think like a Tester"
-
-| 技能 | 內容 | 進度 |
-|------|------|------|
-| 邏輯 | STLC、Bug Report (Jira 格式) | 📝 進行中 |
-| 工具 | Chrome DevTools (Network, Elements) | ⏳ 待開始 |
-| 語言 | Python 基礎 (變數、迴圈、函式) | ✅ **完成 (mission 1-7)** |
-
-**產出**:
-- [x] Python 基礎完成 (7/7 missions)
-- [ ] Bug Report (真實網站抓 Bug)
-- [ ] Python「自動抽籤機」
-
----
-
-### 🟡 Phase 2：自動化武裝 (Month 4-6)
-**目標**: IronYun 等級的硬派技術  
-**心法**: "Don't Repeat Yourself"
-
-| 技能 | 內容 |
-|------|------|
-| 自動化 | Playwright (Python) |
-| 系統 | Linux 基礎 (ls, cd, grep, tail) |
-| 協作 | Git (add, commit, push) |
-
-**產出**:
-- [ ] 自動登入腳本 (Playwright)
-- [ ] GitHub 綠格子
-
----
-
-### 🔴 Phase 3：指揮官覺醒 (Month 7-9)
-**目標**: 拿下 BotBonnie S+ Offer  
-**心法**: "Test the Brain"
-
-| 技能 | 內容 |
-|------|------|
-| API | Python Requests |
-| AI | LangChain 概念 |
-| 整合 | CI/CD 概念 |
-
-**產出**:
-- [ ] AI Chatbot 測試框架
+- **Phase 1 (Week 1-4)**: Bug Hunting & Manual Testing
+- **Phase 2 (Week 5-10)**: Playwright 自動化 + pytest
+- **Phase 3 (Week 11-14)**: AI 產品測試
+- **Phase 4 (Week 15-20)**: API 測試 + CI/CD
+- **Phase 5 (Week 21-24)**: Portfolio & Job Hunting
 
 ---
 
 ## 📍 當前進度
 
-- **Phase**: 1 - 生存與偵查
-- **Focus**: Python 基礎 ✅ **完成**
-- **Next**: Chrome DevTools、Bug Report、自動抽籤機
-- **Last Updated**: 2025-12-14
+- **Phase**: 1 - Bug Hunting & Manual Testing
+- **Focus**: Python 基礎 ✅ 完成（mission 1-7）
+- **Next**: AcademyBugs 完整測試 + Bug Report
+- **Last Updated**: 2026-02-11
 
 ---
 
+## ✅ 學習專案 TODO
+
+- [ ] Phase 1: AcademyBugs 完整測試（至少 20 個 Bug Report）
+- [ ] Phase 2: The Internet 自動化框架（10 個場景 + pytest + Allure）
+- [ ] Phase 3: Perplexity AI 測試（Test Plan + 3-5 自動化）
+- [ ] Phase 4: API 測試框架（CRUD + Requests + CI/CD）
+- [ ] Phase 5: Portfolio & Job Hunting（README 統一格式 + 履歷）
+
+---
+
+## 📝 Log 建立規則
+
+- 日誌一律放在 `00_Docs/Log/`，命名：`YYYYMMDD_Log.md`。
+- 每次新增日誌後，請更新本頁「今日日誌」連結。
+- 日誌需使用 Obsidian 語法（參考 `.github/prompts/NotesRules.instructions.md`）。
+- 每篇日誌包含：Frontmatter、`> [!summary]`、`> [!link]`。
+
 ## 🔗 快速導航
 
-- [今日日誌](./20251214_Log.md)
+- [今日日誌](./Log/20260210_Log.md)
 - [Python 基礎練習](../01_Phase1_Survival/Python_Basics/) — ✅ 完成
 - [成果展示](../Portfolio/)
 - [GitHub Repo](https://github.com/id1001624/Project_Orchestrator)
